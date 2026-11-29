@@ -66,7 +66,8 @@ Until then the card keeps its styled static fallback — nothing breaks.
 
 | Project | Card | Detail page |
 | --- | --- | --- |
-| **Tourism** (Flutter Android app: maps, AI guide, safety zones, SOS, Digital ID, Eco Score) | `index.html` (first, featured) | [`projects/tourism.html`](projects/tourism.html) → `/projects/tourism` |
+| **DukaanDost** (Flutter Android business app foundation for small Indian shops: Hindi/English, OTP auth, PIN/biometrics, 5-tab shell, Firestore rules) | `index.html` (first, featured) | [`projects/dukaandost.html`](projects/dukaandost.html) → `/projects/dukaandost` |
+| **Tourism** (Flutter Android app: maps, AI guide, safety zones, SOS, Digital ID, Eco Score) | `index.html` (featured) | [`projects/tourism.html`](projects/tourism.html) → `/projects/tourism` |
 | **IND Editor** (Flutter video editor) | `index.html` (featured) | — |
 | **Rebiton** (AI agent bot) | `index.html` | — |
 | **Client Automations** | `index.html` | — |
@@ -92,6 +93,7 @@ No CSS or JS changes are needed — the case-study styles and the lightbox are a
 - `assets/piyush-photo.png` — profile-card avatar (illustrated stand-in; auto-replaced by your real Discord photo once Lanyard is joined)
 - `assets/rebiton-logo.png`, `assets/rebiton-banner.jpg` — Rebiton project card
 - `assets/ind-editor-logo.png`, `assets/ind-editor-banner.jpg` — IND Editor project card
+- `assets/dukaandost-logo.png`, `assets/dukaandost-banner.jpg` — DukaanDost project card & case study
 - `assets/tourism-logo.png`, `assets/tourism-banner.jpg` — Tourism project card
 - `assets/tourism/*.webp` — seven app screenshots used by the case-study gallery and lightbox
 - To use your real selfie: GitHub → repo → `assets/` → **Add file → Upload files** → upload as `piyush-photo.png` (same name = instant swap, no code change).
