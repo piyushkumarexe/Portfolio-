@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DukaanDost — Android Business App for Small Indian Shops | Piyush Kumar</title>
+  <meta name="description" content="DukaanDost is an Android-first Flutter business app foundation by Piyush Kumar for small Indian retailers: bilingual Hindi &amp; English support, Firebase OTP sign-in, PIN &amp; biometric app lock, five-tab shop workflow and role-based Firestore security." />
+  <meta name="author" content="Piyush Kumar" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0a0908" />
+  <link rel="canonical" href="https://www.piyushsdevportfolio.dev/projects/dukaandost" />
+  <!-- Open Graph / social sharing -->
+  <meta property="og:title" content="DukaanDost — Business App Foundation for Small Indian Shops" />
+  <meta property="og:description" content="Android-first Flutter app designed around billing, inventory, udhaar and business reporting in Hindi &amp; English." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.piyushsdevportfolio.dev/projects/dukaandost" />
+  <meta property="og:site_name" content="Piyush's Portfolio" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://www.piyushsdevportfolio.dev/assets/dukaandost-banner.jpg" />
+  <meta property="og:image:alt" content="DukaanDost — Billing, Inventory &amp; Udhaar for Small Indian Shops" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1568" />
+  <meta property="og:image:height" content="672" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DukaanDost — Business App Foundation for Small Indian Shops" />
+  <meta name="twitter:description" content="Android-first Flutter app designed around billing, inventory, udhaar and business reporting in Hindi &amp; English." />
+  <meta name="twitter:image" content="https://www.piyushsdevportfolio.dev/assets/dukaandost-banner.jpg" />
+  <meta name="twitter:image:alt" content="DukaanDost — Billing, Inventory &amp; Udhaar for Small Indian Shops" />
+  <!-- Structured data for the app and the case-study page -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.piyushsdevportfolio.dev/projects/dukaandost#app",
+        "name": "DukaanDost",
+        "alternateName": "DukaanDost — Business App for Small Indian Shops",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "0.2.0 (M1 Foundation)",
+        "url": "https://www.piyushsdevportfolio.dev/projects/dukaandost",
+        "downloadUrl": "https://github.com/piyushkumarexe/DukaanDost/releases/tag/0.2.0",
+        "installUrl": "https://github.com/piyushkumarexe/DukaanDost/releases/download/0.2.0/Dukaandost.apk",
+        "codeRepository": "https://github.com/piyushkumarexe/Dukan-original",
+        "programmingLanguage": ["Dart", "TypeScript"],
+        "description": "An Android-first Flutter business app foundation for small Indian retailers, bringing billing, inventory, customer credit (udhaar) and business reporting into one simple, bilingual Hindi and English app.",
+        "image": "https://www.piyushsdevportfolio.dev/assets/dukaandost-banner.jpg",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@id": "https://www.piyushsdevportfolio.dev/#piyush-kumar" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.piyushsdevportfolio.dev/" },
+          { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.piyushsdevportfolio.dev/#projects" },
+          { "@type": "ListItem", "position": 3, "name": "DukaanDost" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Crawlable, stable favicon URL -->
+  <link rel="icon" href="/assets/portfolio-mark-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/assets/portfolio-mark-192.png" />
+
+  <!-- Fonts: Playfair Display (serif display) + Inter (body) + JetBrains Mono (labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,700;1,800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <noscript><style>.loader { display: none; }</style></noscript>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <!-- ============================================================
+       LOADER
+       ============================================================ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader--logo">Piyush&nbsp;<em>&lt;/&gt;</em></span>
+    <div class="loader--bar" aria-hidden="true"><span></span></div>
+    <span class="loader--text">Loading project</span>
+  </div>
+
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="/" aria-label="Piyush Kumar — home">
+      <span class="nav__brand-serif">Piyush</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="/#skills">Stack</a>
+      <a href="/#projects">Projects</a>
+      <a href="/#journey">Journey</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <span class="nav__status" id="navStatus" title="Discord presence · Local time in IST (UTC+5:30)">
+        <span class="nav__status-dot"></span>
+        <span id="navState">Online</span>
+        <span class="nav__status-sep">·</span>
+        <time id="clock" datetime>IST —:—</time>
+      </span>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="/#projects">Projects</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">DukaanDost</span>
+          </nav>
+
+          <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>Case Study · Android App · Flutter</p>
+
+          <h1 class="hero__name hero__name--project">
+            Dukaan<em class="hero__name-accent">Dost.</em>
+          </h1>
+
+          <p class="hero__sub">An Android-first business app foundation for small Indian shops.</p>
+
+          <p class="hero__meta">
+            <span>v0.2.0 · M1 Foundation</span><span class="dot">·</span>
+            <span>Hindi &amp; English</span><span class="dot">·</span>
+            <span>Flutter · Riverpod · Firebase</span>
+          </p>
+
+          <p class="hero__desc">
+            DukaanDost is an early-stage Flutter app designed around the everyday needs of
+            <strong>small Indian retailers</strong>. The product direction is to bring
+            <strong>billing, inventory, customer credit (udhaar), and business reporting</strong>
+            into one simple, bilingual app — backed by Firebase OTP sign-in, biometric security, and
+            role-aware Firestore rules.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--gold" href="https://github.com/piyushkumarexe/DukaanDost/releases/download/0.2.0/Dukaandost.apk" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 20h14v-2H5v2ZM19 9h-4V3H9v6H5l7 7 7-7Z"/></svg>
+              Download APK (v0.2.0)
+            </a>
+            <a class="btn btn--outline" href="https://github.com/piyushkumarexe/Dukan-original" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+              Project Repository
+            </a>
+            <a class="btn btn--outline" href="#milestone">Current Milestone</a>
+          </div>
+        </div>
+
+        <!-- App release card -->
+        <aside class="hero__side" aria-label="Release information">
+          <div class="pcard">
+            <div class="pcard__banner pcard__banner--dukaan" aria-hidden="true"></div>
+            <div class="pcard__body">
+              <div class="pcard__avatar-wrap">
+                <img class="pcard__avatar pcard__avatar--app" src="../assets/dukaandost-logo.png" alt="DukaanDost app icon" width="92" height="92" />
+                <span class="pcard__status-dot is-idle" title="M1 Foundation Milestone"></span>
+              </div>
+
+              <div class="pcard__id">
+                <h2 class="pcard__name">DukaanDost</h2>
+                <span class="pcard__role">Android</span>
+              </div>
+
+              <p class="pcard__loc">📍 Built in Lucknow · For Indian Retailers</p>
+
+              <div class="pcard__divider" aria-hidden="true"></div>
+
+              <div class="pcard__widget">
+                <p class="pcard__widget-label">Current Release</p>
+                <dl style="margin:0">
+                  <div class="pcard__kv"><dt>Version</dt><dd>v0.2.0 · M1 Foundation</dd></div>
+                  <div class="pcard__kv"><dt>Languages</dt><dd>English &amp; हिंदी</dd></div>
+                  <div class="pcard__kv"><dt>Auth</dt><dd>Firebase Phone OTP (+91)</dd></div>
+                  <div class="pcard__kv"><dt>CI Checks</dt><dd>Flutter · Functions · Rules</dd></div>
+                </dl>
+              </div>
+
+              <div class="pcard__divider" aria-hidden="true"></div>
+
+              <div class="pcard__widget">
+                <p class="pcard__widget-label">Repositories</p>
+                <div class="pcard__activity">
+                  <span class="pcard__activity-emoji">🏪</span>
+                  <div>
+                    <b>piyushkumarexe/Dukan-original</b>
+                    <span>Source · Releases on /DukaanDost</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pcard__btns">
+                <a class="btn btn--gold btn--sm" href="#download">Get the APK</a>
+                <a class="btn btn--outline btn--sm" href="https://github.com/piyushkumarexe/Dukan-original" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Stats band -->
+      <div class="container">
+        <div class="stats" role="list" aria-label="Project numbers">
+          <div class="stat" role="listitem">
+            <b class="stat__num" data-target="2" data-suffix="">2</b>
+            <span class="stat__label">Languages (EN / HI)</span>
+          </div>
+          <div class="stat" role="listitem">
+            <b class="stat__num" data-target="5" data-suffix="">5</b>
+            <span class="stat__label">Core App Tabs</span>
+          </div>
+          <div class="stat" role="listitem">
+            <b class="stat__num" data-target="6" data-suffix="-digit">6-digit</b>
+            <span class="stat__label">PIN + Biometric Lock</span>
+          </div>
+          <div class="stat" role="listitem">
+            <b class="stat__num" data-target="4" data-suffix="">4</b>
+            <span class="stat__label">Automated CI Checks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         01 — PRODUCT DIRECTION
+         ============================================================ -->
+    <section class="section" id="overview">
+      <div class="container">
+        <p class="section__index">01</p>
+        <h2 class="section__title">Product Direction</h2>
+
+        <figure class="project__media" style="margin:0 0 28px">
+          <img src="../assets/dukaandost-banner.jpg" alt="DukaanDost — Billing, Inventory, Udhaar &amp; Reports in Hindi and English" width="1568" height="672" loading="lazy" />
+        </figure>
+
+        <div class="grid">
+          <article class="card">
+            <span class="card__icon">🏪</span>
+            <h3 class="card__title">Built for Kirana &amp; Retail</h3>
+            <p class="card__text">
+              Small Indian shopkeepers often split daily operations across paper registers, WhatsApp
+              notes, and separate ledger apps. DukaanDost brings billing, stock, customer credit
+              (udhaar), and reporting under one roof.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">🗣️</span>
+            <h3 class="card__title">Bilingual From Day One</h3>
+            <p class="card__text">
+              Full English and Hindi support starting right at onboarding, with the option to switch
+              languages anytime in settings — paired with bundled Inter and Noto Sans Devanagari
+              typography for crisp rendering offline.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">🔐</span>
+            <h3 class="card__title">Security-First Foundation</h3>
+            <p class="card__text">
+              Shop data is protected on-device with PIN &amp; biometric app lock, and in the cloud
+              with Firebase App Check, shop-membership rules, owner/staff role enforcement, and Zod
+              validation schemas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         02 — IMPLEMENTED IN CURRENT MILESTONE (M1)
+         ============================================================ -->
+    <section class="section" id="milestone">
+      <div class="container">
+        <p class="section__index">02</p>
+        <h2 class="section__title">Implemented in Milestone M1</h2>
+
+        <div class="feats">
+          <article class="feat">
+            <span class="feat__icon">🌐</span>
+            <div>
+              <h3 class="feat__title">English &amp; Hindi Support</h3>
+              <p class="feat__text">
+                Language selection right during onboarding, with the flexibility to switch between
+                <strong>English and Hindi</strong> at any time from app settings.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">📱</span>
+            <div>
+              <h3 class="feat__title">Phone-Number Sign-In</h3>
+              <p class="feat__text">
+                Frictionless <strong>Firebase OTP authentication</strong> tailored specifically for
+                Indian mobile numbers, letting shopkeepers sign in without email or passwords.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">🔒</span>
+            <div>
+              <h3 class="feat__title">Optional App Lock</h3>
+              <p class="feat__text">
+                A <strong>4–6 digit PIN</strong>, device biometric unlock, escalating lockout timers
+                after failed attempts, and automatic locking after one minute in the background.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">⚙️</span>
+            <div>
+              <h3 class="feat__title">App Settings</h3>
+              <p class="feat__text">
+                Complete preferences screen with <strong>light, dark, and system theme</strong>
+                options, language switching, PIN/biometric security controls, and clean logout.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">🗂️</span>
+            <div>
+              <h3 class="feat__title">Five-Tab App Structure</h3>
+              <p class="feat__text">
+                Dedicated shell navigation across <strong>Home, Items, New Bill, Customers, and
+                Reports</strong>, with GoRouter routing and initial screen layouts in place.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">🛡️</span>
+            <div>
+              <h3 class="feat__title">Security &amp; Backend Groundwork</h3>
+              <p class="feat__text">
+                Firestore access rules for <strong>shop membership and owner/staff roles</strong>,
+                plus Zod validation schemas and exact money-handling helpers for billing and ledgers.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">🚦</span>
+            <div>
+              <h3 class="feat__title">Automated CI Checks</h3>
+              <p class="feat__text">
+                GitHub Actions workflows covering <strong>Flutter analysis &amp; tests</strong>,
+                Cloud Functions checks, emulator-backed Firestore rules tests, and PR debug APK builds.
+              </p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <span class="feat__icon">🎨</span>
+            <div>
+              <h3 class="feat__title">Centralized Design System</h3>
+              <p class="feat__text">
+                Unified Material theme with light/dark palettes and bundled
+                <strong>Inter + Noto Sans Devanagari</strong> fonts for consistent bilingual UI.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         03 — TECHNICAL HIGHLIGHTS
+         ============================================================ -->
+    <section class="section" id="stack">
+      <div class="container">
+        <p class="section__index">03</p>
+        <h2 class="section__title">Technical Highlights</h2>
+
+        <div class="grid">
+          <article class="card">
+            <span class="card__icon">📱</span>
+            <h3 class="card__title">Flutter Client</h3>
+            <p class="card__text">
+              Built with Flutter and Dart, using Riverpod for predictable reactive state management
+              and GoRouter for declarative navigation and auth/lock guards.
+            </p>
+            <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Riverpod</span><span class="tag">GoRouter</span><span class="tag">Material 3</span></div>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">☁️</span>
+            <h3 class="card__title">Firebase &amp; Cloud Functions</h3>
+            <p class="card__text">
+              Firebase Authentication, Cloud Firestore, and Firebase App Check paired with a
+              TypeScript / Node.js Cloud Functions project, Zod schemas, and emulator rules tests.
+            </p>
+            <div class="tags"><span class="tag">Firebase Auth</span><span class="tag">Firestore</span><span class="tag">App Check</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Zod</span></div>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">🔐</span>
+            <h3 class="card__title">On-Device Security &amp; Fonts</h3>
+            <p class="card__text">
+              Uses encrypted local storage and hardware biometrics for app-lock credentials, plus
+              bundled Inter and Noto Sans Devanagari fonts for reliable Hindi &amp; English rendering.
+            </p>
+            <div class="tags"><span class="tag">Secure Storage</span><span class="tag">Biometrics</span><span class="tag">Inter</span><span class="tag">Noto Sans Devanagari</span><span class="tag">GitHub Actions</span></div>
+          </article>
+        </div>
+
+        <div class="specs" style="margin-top:20px">
+          <div class="spec">
+            <p class="spec__label">State &amp; Routing</p>
+            <p class="spec__value">Riverpod <span style="color:var(--dim)">+ GoRouter</span></p>
+          </div>
+          <div class="spec">
+            <p class="spec__label">Backend</p>
+            <p class="spec__value">TypeScript <span style="color:var(--dim)">· Functions + Zod</span></p>
+          </div>
+          <div class="spec">
+            <p class="spec__label">Access Control</p>
+            <p class="spec__value">Owner / Staff <span style="color:var(--dim)">· Firestore Rules</span></p>
+          </div>
+          <div class="spec">
+            <p class="spec__label">CI / CD</p>
+            <p class="spec__value">GitHub Actions <span style="color:var(--dim)">· 4 automated jobs</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         04 — CURRENT DEVELOPMENT STATUS
+         ============================================================ -->
+    <section class="section" id="status">
+      <div class="container">
+        <p class="section__index">04</p>
+        <h2 class="section__title">Current Development Status</h2>
+
+        <div class="grid">
+          <article class="card">
+            <span class="card__icon">✅</span>
+            <h3 class="card__title">Ready in M1 Foundation</h3>
+            <ul class="bullets">
+              <li><b>Bilingual onboarding</b> &amp; runtime English/Hindi switching</li>
+              <li><b>Phone OTP sign-in</b> for Indian mobile numbers</li>
+              <li><b>PIN + biometric lock</b> with auto-lock &amp; failed-attempt backoff</li>
+              <li><b>5-tab navigation shell</b>, theme controls &amp; CI test suite</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">🚧</span>
+            <h3 class="card__title">In Active Development</h3>
+            <ul class="bullets">
+              <li><b>Items &amp; Customers</b> CRUD and inventory tracking workflows</li>
+              <li><b>New Bill creation</b>, udhaar ledger entries &amp; live sales figures</li>
+              <li><b>Business reports</b> and shareable PDF receipts</li>
+              <li><b>Queued offline-write</b> syncing for spotty shop connectivity</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card__icon">🧱</span>
+            <h3 class="card__title">Backend Groundwork</h3>
+            <ul class="bullets">
+              <li><b>Cloud Functions</b> currently expose a verified health-check endpoint</li>
+              <li><b>Billing &amp; ledger</b> Zod schemas and money helpers are in place</li>
+              <li><b>Shop membership</b> &amp; role rules are tested against the Firebase emulator</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="note-card">
+          <span class="note-card__icon">📋</span>
+          <div>
+            <p>
+              <strong>Transparent milestone scope.</strong> The current release is the
+              <strong>M1 foundation milestone</strong>. The Items, New Bill, Customers, and Reports
+              screens are present in the app, while their end-to-end business workflows (live sales
+              figures, item/customer management, bill creation, PDF receipts, and queued offline
+              sync) are actively being built on top of the validated schemas and security rules.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         05 — DOWNLOAD & REPOSITORY
+         ============================================================ -->
+    <section class="section" id="download">
+      <div class="container">
+        <p class="section__index">05</p>
+        <h2 class="section__title">Download &amp; Repository</h2>
+
+        <div class="dl">
+          <div class="dl-row dl-row--rec">
+            <span class="dl__name">Dukaandost.apk (v0.2.0)</span>
+            <span class="dl__size">M1 Build</span>
+            <span class="dl__for">✅ Android foundation release — onboarding, Hindi/English, OTP auth, app lock &amp; 5-tab shell</span>
+            <a class="btn btn--gold btn--sm" href="https://github.com/piyushkumarexe/DukaanDost/releases/download/0.2.0/Dukaandost.apk" rel="noopener">Download APK</a>
+          </div>
+
+          <div class="dl-row">
+            <span class="dl__name">piyushkumarexe/Dukan-original</span>
+            <span class="dl__size">GitHub</span>
+            <span class="dl__for">Primary project source repository (Flutter app, Cloud Functions &amp; Firestore rules)</span>
+            <a class="btn btn--outline btn--sm" href="https://github.com/piyushkumarexe/Dukan-original" target="_blank" rel="noopener">Open Repo</a>
+          </div>
+
+          <div class="dl-row">
+            <span class="dl__name">piyushkumarexe/DukaanDost</span>
+            <span class="dl__size">Releases</span>
+            <span class="dl__for">Public release channel hosting downloadable Android APK builds</span>
+            <a class="btn btn--outline btn--sm" href="https://github.com/piyushkumarexe/DukaanDost/releases" target="_blank" rel="noopener">All Releases</a>
+          </div>
+        </div>
+
+        <div class="cta-banner">
+          <h3 class="cta-banner__title">Building a product for Indian businesses?</h3>
+          <p class="cta-banner__text">Bilingual Flutter apps, Firebase backends, role-based security, or custom business workflows — let's build something reliable together.</p>
+          <a class="btn btn--gold" href="mailto:piyushpk811@gmail.com">Work With Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">Piyush's Portfolio</span>
+      <span>© 2026 Piyush Kumar · Built with plain HTML, CSS &amp; JS</span>
+      <a href="/#projects" class="footer__top">← All projects</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
